@@ -144,8 +144,8 @@ function render(parts, vals, prevEl, btn){
   btn.dataset.text = plain;
 }
 
-const IG = [{k:'egyseg',ph:'[egység]'}," intézkedés alá von egy ",{k:'szin',ph:'[szín]'}," ",{k:'tipus',ph:'[típus]'}," járművet, ",{k:'rendszam',ph:'[rendszám]'}," rendszámmal, ",{k:'hol',ph:'[hol]'}," térségén. A járműben ",{k:'fo',ph:'[fő]'}," fő tartózkodik. Az egység nem elérhető."];
-const CS = ["Pénzbírságot fogok kiosztani önnek ",{k:'osszeg',ph:'[pénzösszeg]'}," értékben, ",{k:'indok',ph:'[indok]'}," végett, amit 72 órája van befizetni bármely bankban."];
+const IG = [{k:'egyseg',ph:'[egység]'}," intézkedés alá von egy ",{k:'szin',ph:'[szín]'}," ",{k:'tipus',ph:'[típus]'}," gépjárművet, ",{k:'rendszam',ph:'[rendszám]'}," forgalmi rendszámmal, ",{k:'hol',ph:'[hol]'}," térségén. A járműben ",{k:'fo',ph:'[fő]'}," fő tartózkodik."];
+const CS = ["A csekk összege ",{k:'osszeg',ph:'[pénzösszeg]'},", ",{k:'indok',ph:'[indok]'}," végett, amit 72 órája van befizetni bármely bankban."];
 
 function updIg(){
   const fo = parseInt($("ig-fo").value, 10);
