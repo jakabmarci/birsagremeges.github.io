@@ -160,7 +160,7 @@ function updCs(){
   render(CS, {osszeg:fmt, indok:$("cs-indok").value}, $("cs-prev"), $("cs-copy"));
 }
 
-const VG = [{k:'egyseg',ph:'[egység]'}," Végzett az intézkedéssel ",{k:'hol',ph:'[hely]'}," térségében, ismét elérhető és riasztható."];
+const VG = [{k:'egyseg',ph:'[egység]'}," végzett az intézkedéssel ",{k:'hol',ph:'[hely]'}," térségében, ismét elérhető és riasztható."];
 const TI = [{k:'egyseg',ph:'[egység]'}," A lekérdezett személy mélységi átvizsgálása nem indokolt."];
 function updVg(){ render(VG, {egyseg:$("s-egyseg").value, hol:$("s-hol").value}, $("vg-prev"), $("vg-copy")); }
 function updTi(){ render(TI, {egyseg:$("s-egyseg").value}, $("ti-prev"), $("ti-copy")); }
